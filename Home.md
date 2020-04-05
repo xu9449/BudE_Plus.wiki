@@ -1,7 +1,6 @@
-Welcome to the Pet-Adoption-Helper wiki!  
   
 Website idea:
-To help adopter easily adopt a pet 
+To help adopter easily adopt a pet with imersive experience.
 
 # SQL:
 
