@@ -1,6 +1,14 @@
   
 Website idea:
 To help adopter easily adopt a pet with imersive experience.
+  
+Logic   
+
+Main Page:  
+Location based,   
+  
+  
+ 
 
 # SQL:
 
